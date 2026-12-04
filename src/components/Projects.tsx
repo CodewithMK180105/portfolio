@@ -8,6 +8,34 @@ import ImageCarousel from "@/components/ImageCarousel";
 
 export default function Projects() {
   const projects = [
+        {
+      title: "Seekr",
+      duration: "December 2026",
+      image: [
+        "/images/seekr-1.png",
+        "/images/seekr-2.png",
+        "/images/seekr-3.png",
+      ],
+      description:
+        "An autonomous AI hybrid search and research engine combining PostgreSQL full-text and pgvector semantic retrieval via Reciprocal Rank Fusion (92.5% Recall@10, 49ms P95), SSRF-hardened on-demand BullMQ web discovery, prompt-injection-guarded RAG synthesis with verified citations, Redis and pgvector semantic caching, Lua sliding-window rate limiting, and Prometheus telemetry.",
+      techStack: [
+        "Next.js",
+        "TypeScript",
+        "Express.js",
+        "PostgreSQL",
+        "pgvector",
+        "Redis",
+        "BullMQ",
+        "Prisma",
+        "Gemini API",
+        "Tailwind CSS",
+      ],
+      links: {
+        github: "https://github.com/CodewithMK180105/seekr",
+        demo: "https://seekr.mkgupta.in/",
+        presentation: "",
+      },
+    },
     {
       title: "EduTrace AI",
       duration: "March 2026",
@@ -35,32 +63,6 @@ export default function Projects() {
         presentation: "",
       },
     },
-    // {
-    //   title: "PhishGuard AI",
-    //   duration: "March 2026",
-    //   image: [
-    //     "/images/projects/phishguard/1.webp",
-    //     "/images/projects/phishguard/2.webp",
-    //     "/images/projects/phishguard/3.webp",
-    //   ],
-    //   description:
-    //     "An AI-powered cybersecurity platform that proactively detects phishing websites, malicious URLs, scam content, and suspicious webpages using machine learning models, real-time browser protection, and explainable AI.",
-    //   techStack: [
-    //     "Python",
-    //     "Flask",
-    //     "PyTorch",
-    //     "Next.js",
-    //     "MongoDB",
-    //     "Auth0",
-    //     "Tailwind CSS",
-    //     "Chrome Extension",
-    //   ],
-    //   links: {
-    //     github: "",
-    //     demo: "",
-    //     presentation: "",
-    //   },
-    // },
     {
       title: "Attendease",
       duration: "February 2026",
@@ -85,32 +87,6 @@ export default function Projects() {
       links: {
         github: "https://github.com/CodewithMK180105/Attendance_Request_System",
         demo: "attendease-eight.vercel.app/",
-        presentation: "",
-      },
-    },
-    {
-      title: "Polymarket",
-      duration: "July 2026",
-      image: [
-        "/images/polymarket-dashboard.png",
-        "/images/polymarket-markets.png",
-        "/images/polymarket-market.png",
-      ],
-      description:
-        "A Web3-native prediction market platform featuring a centralized limit order book (CLOB), secure wallet authentication, real-time portfolio management, and transactional trade execution.",
-      techStack: [
-        "React.js",
-        "Express.js",
-        "PostgreSQL",
-        "Prisma",
-        "Supabase",
-        "TypeScript",
-        "Tailwind CSS",
-        "Turborepo",
-      ],
-      links: {
-        github: "https://github.com/CodewithMK180105/polymarket",
-        demo: "polymarket-gamma-six.vercel.app",
         presentation: "",
       },
     },
