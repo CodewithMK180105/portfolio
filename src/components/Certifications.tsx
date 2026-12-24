@@ -56,48 +56,23 @@ export default function Certifications() {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
       transition={{ duration: 0.6 }}
-      className="mt-16 sm:mt-20 scroll-mt-24"
+      className="scroll-mt-24"
     >
       <div className="flex flex-col items-start gap-1">
-        <span className="inline-block rounded-lg bg-orange-100 px-3 py-1 text-sm sm:text-base font-semibold text-orange-800 dark:bg-slate-800 dark:text-orange-400 shadow-2xs">
-          Certifications
-        </span>
+        <h2 className="heading">Certifications</h2>
         <p className="mt-1 text-xs sm:text-sm text-zinc-500 dark:text-slate-400">
           Professional cloud and generative AI engineering credentials.
         </p>
       </div>
 
-      <div className="mt-6 sm:mt-8 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3 sm:gap-6">
+      <div className="credentials">
         {certifications.map((cert) => {
           const Icon = cert.icon;
 
           return (
             <article
               key={cert.title}
-              className="
-                group
-                flex
-                flex-col
-                justify-between
-                rounded-2xl
-                sm:rounded-3xl
-                border
-                border-zinc-200/80
-                bg-white/70
-                p-5
-                sm:p-6
-                backdrop-blur-xl
-                shadow-sm
-                transition-all
-                duration-300
-                hover:-translate-y-1.5
-                hover:border-orange-300/80
-                hover:shadow-lg
-                dark:border-slate-800/80
-                dark:bg-slate-900/60
-                dark:hover:border-sky-500/40
-                dark:hover:shadow-sky-500/10
-              "
+              className="ticket group"
             >
               <div>
                 {/* Header: Issuer Icon & Credly Verified Tag */}
@@ -132,37 +107,7 @@ export default function Certifications() {
                   href={cert.credentialUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="
-                    inline-flex
-                    w-full
-                    items-center
-                    justify-center
-                    gap-2
-                    rounded-xl
-                    border
-                    border-zinc-200
-                    bg-white
-                    px-4
-                    py-2.5
-                    text-sm
-                    font-medium
-                    text-zinc-800
-                    shadow-2xs
-                    transition-all
-                    duration-200
-                    hover:border-zinc-300
-                    hover:bg-zinc-50
-                    hover:text-zinc-950
-                    hover:shadow-xs
-                    hover:scale-[1.02]
-                    active:scale-95
-                    dark:border-slate-700/80
-                    dark:bg-slate-800/70
-                    dark:text-slate-200
-                    dark:hover:border-slate-600
-                    dark:hover:bg-slate-800
-                    dark:hover:text-white
-                  "
+                  className="credential-link"
                 >
                   <Award size={16} className="text-orange-500 dark:text-sky-400" />
                   <span>View Credential</span>

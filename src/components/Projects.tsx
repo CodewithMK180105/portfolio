@@ -126,23 +126,21 @@ export default function Projects() {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
       transition={{ duration: 0.6 }}
-      className="mt-16 sm:mt-20 scroll-mt-24"
+      className="scroll-mt-24"
     >
-      <span className="inline-block rounded-lg bg-orange-100 px-3 py-1 text-sm sm:text-base font-semibold text-orange-800 dark:bg-slate-800 dark:text-orange-400 shadow-2xs">
-        My Projects
-      </span>
+      <h2 className="heading">My Projects</h2>
 
-      <div className="mt-6 sm:mt-8 grid gap-6 sm:gap-8 md:grid-cols-2">
+      <div className="showcase">
         {projects.map((project) => (
           <div
             key={project.title}
-            className="group flex flex-col overflow-hidden rounded-2xl sm:rounded-3xl border border-zinc-200/80 bg-white/70 shadow-sm backdrop-blur-xl transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-orange-300/80 dark:border-slate-800/80 dark:bg-slate-900/60 dark:hover:border-sky-500/40 dark:hover:shadow-sky-500/10"
+            className="project group"
           >
-            <div className="p-3 sm:p-5">
+            <div className="screen">
               <ImageCarousel images={project.image} contain={true} />
             </div>
 
-            <div className="flex flex-1 flex-col p-4 sm:p-6 pt-0 sm:pt-0">
+            <div className="summary">
               <h3 className="text-xl sm:text-2xl font-bold text-zinc-900 transition-colors group-hover:text-orange-600 dark:text-slate-100 dark:group-hover:text-sky-400">
                 {project.title}
               </h3>
@@ -159,7 +157,7 @@ export default function Projects() {
                 {project.techStack.map((tech) => (
                   <span
                     key={tech}
-                    className="rounded-full border border-blue-500/20 bg-blue-50/70 px-2.5 py-1 text-xs font-medium text-blue-700 transition-transform duration-200 hover:scale-105 select-none dark:border-blue-500/30 dark:bg-blue-950/40 dark:text-blue-300"
+                    className="technology"
                   >
                     {tech}
                   </span>

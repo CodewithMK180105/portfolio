@@ -175,45 +175,15 @@ export default function Skills() {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
       transition={{ duration: 0.6 }}
-      className="mt-16 sm:mt-20 scroll-mt-24"
+      className="scroll-mt-24"
     >
-      <span className="inline-block rounded-lg bg-orange-100 px-3 py-1 text-sm sm:text-base font-semibold text-orange-800 dark:bg-slate-800 dark:text-orange-400 shadow-2xs">
-        Technical Skills
-      </span>
+      <h2 className="heading">Technical Skills</h2>
 
-      <div className="mt-6 sm:mt-8 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3 sm:gap-6">
+      <div className="directory">
         {skillCategories.map((category) => (
           <article
-            key={category.title}
-            className="
-              group
-              flex
-              flex-col
-              rounded-2xl
-              sm:rounded-3xl
-              border
-              border-zinc-200/80
-              bg-white/70
-              p-5
-              sm:p-6
-              backdrop-blur-xl
-              shadow-sm
-              transition-all
-              duration-300
-              hover:-translate-y-1.5
-              hover:shadow-lg
-              hover:border-orange-300/80
-
-              dark:border-slate-800/80
-              dark:bg-slate-900/60
-              dark:hover:border-sky-500/40
-              dark:hover:shadow-sky-500/10
-            "
-          >
-            <h3 className="mb-4 sm:mb-5 flex items-center gap-3 text-base sm:text-lg font-bold text-zinc-900 dark:text-slate-100">
-              <span className="h-2 w-2 sm:h-2.5 sm:w-2.5 shrink-0 rounded-full bg-orange-500 ring-4 ring-orange-500/20 group-hover:scale-125 transition-transform duration-300" />
-              <span>{category.title}</span>
-            </h3>
+            key={category.title}>
+            <h3>{category.title}</h3>
 
             <div className="flex flex-wrap gap-2 sm:gap-2.5">
               {category.skills.map((skill) => {
@@ -222,42 +192,10 @@ export default function Skills() {
                 return (
                   <div
                     key={skill.name}
-                    className="
-                      group/pill
-                      flex
-                      items-center
-                      gap-2
-                      rounded-full
-                      border
-                      border-zinc-200/80
-                      bg-zinc-100/80
-                      px-3
-                      py-1.5
-                      sm:px-3.5
-                      sm:py-2
-
-                      shadow-xs
-                      transition-all
-                      duration-200
-
-                      hover:-translate-y-0.5
-                      hover:scale-105
-                      hover:border-orange-300
-                      hover:bg-white
-                      hover:shadow-xs
-
-                      dark:border-slate-700/70
-                      dark:bg-slate-800/70
-                      dark:hover:border-sky-500/50
-                      dark:hover:bg-slate-800
-                      dark:hover:shadow-sky-500/10
-
-                      cursor-default
-                      select-none
-                    "
+                    className="tool group/pill"
                   >
                     <Icon
-                      size={16}
+                      size={22}
                       color={skill.className ? undefined : skill.color}
                       className={`shrink-0 transition-transform duration-200 group-hover/pill:scale-115 ${skill.className || ""}`}
                     />

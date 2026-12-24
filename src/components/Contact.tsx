@@ -40,15 +40,13 @@ export default function Contact() {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
       transition={{ duration: 0.6 }}
-      className="mt-16 sm:mt-20 pb-16 sm:pb-24 scroll-mt-24"
+      className="pb-16 sm:pb-24 scroll-mt-24"
     >
-      <span className="inline-block rounded-lg bg-orange-100 px-3 py-1 text-sm sm:text-base font-semibold text-orange-800 dark:bg-slate-800 dark:text-orange-400 shadow-2xs">
-        Contact
-      </span>
+      <h2 className="heading">Contact</h2>
 
-      <div className="mt-6 sm:mt-8 grid gap-6 sm:gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+      <div className="postcard">
         {/* Left Card */}
-        <div className="rounded-2xl sm:rounded-3xl border border-zinc-200/80 bg-white/70 p-5 sm:p-7 md:p-8 shadow-sm backdrop-blur-xl transition-all duration-300 hover:border-orange-300/80 dark:border-slate-800/80 dark:bg-slate-900/60 dark:hover:border-sky-500/40">
+        <div className="panel">
           <h2 className="text-2xl sm:text-3xl font-bold text-zinc-900 dark:text-slate-100">
             Let&apos;s Connect 👋
           </h2>
@@ -127,7 +125,7 @@ export default function Contact() {
         </div>
 
         {/* Contact Form */}
-        <div className="rounded-2xl sm:rounded-3xl border border-zinc-200/80 bg-white/70 p-5 sm:p-7 md:p-8 shadow-sm backdrop-blur-xl transition-all duration-300 hover:border-orange-300/80 dark:border-slate-800/80 dark:bg-slate-900/60 dark:hover:border-sky-500/40">
+        <div className="panel">
           <h2 className="text-2xl sm:text-3xl font-bold text-zinc-900 dark:text-slate-100">
             Send a Message
           </h2>
@@ -143,7 +141,7 @@ export default function Contact() {
                 name="name"
                 placeholder="Your Name"
                 required
-                className="w-full rounded-xl sm:rounded-2xl border border-zinc-200/90 bg-white px-4 py-3 sm:px-5 sm:py-3.5 text-xs sm:text-sm text-zinc-900 placeholder:text-zinc-400 outline-none transition-all duration-200 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-sky-400 dark:focus:ring-sky-400/20"
+                className="field"
               />
 
               <input
@@ -151,7 +149,7 @@ export default function Contact() {
                 name="email"
                 placeholder="Email Address"
                 required
-                className="w-full rounded-xl sm:rounded-2xl border border-zinc-200/90 bg-white px-4 py-3 sm:px-5 sm:py-3.5 text-xs sm:text-sm text-zinc-900 placeholder:text-zinc-400 outline-none transition-all duration-200 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-sky-400 dark:focus:ring-sky-400/20"
+                className="field"
               />
             </div>
 
@@ -160,7 +158,7 @@ export default function Contact() {
               name="subject"
               placeholder="Subject"
               required
-              className="w-full rounded-xl sm:rounded-2xl border border-zinc-200/90 bg-white px-4 py-3 sm:px-5 sm:py-3.5 text-xs sm:text-sm text-zinc-900 placeholder:text-zinc-400 outline-none transition-all duration-200 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-sky-400 dark:focus:ring-sky-400/20"
+              className="field"
             />
 
             <textarea
@@ -168,13 +166,13 @@ export default function Contact() {
               rows={5}
               placeholder="Write your message..."
               required
-              className="w-full resize-none rounded-xl sm:rounded-2xl border border-zinc-200/90 bg-white px-4 py-3 sm:px-5 sm:py-3.5 text-xs sm:text-sm text-zinc-900 placeholder:text-zinc-400 outline-none transition-all duration-200 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-sky-400 dark:focus:ring-sky-400/20"
+              className="field"
             />
 
             <button
               type="submit"
               disabled={result === "Sending..."}
-              className="w-full sm:w-auto inline-flex cursor-pointer items-center justify-center gap-2 rounded-full bg-gradient-to-r from-orange-500 to-amber-500 px-7 py-3 text-xs sm:text-sm font-semibold text-white shadow-md shadow-orange-500/20 transition-all duration-300 hover:shadow-lg hover:shadow-orange-500/30 hover:scale-[1.03] active:scale-95 disabled:cursor-not-allowed disabled:opacity-70"
+              className="w-full sm:w-auto inline-flex cursor-pointer items-center justify-center gap-2 rounded-full submit px-7 py-3 text-xs sm:text-sm font-semibold text-white shadow-md shadow-orange-500/20 transition-all duration-300 hover:shadow-lg hover:shadow-orange-500/30 hover:scale-[1.03] active:scale-95 disabled:cursor-not-allowed disabled:opacity-70"
             >
               {result === "Sending..." ? (
                 <>

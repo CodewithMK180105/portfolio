@@ -86,11 +86,9 @@ export default function Hackathons() {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
       transition={{ duration: 0.6 }}
-      className="mt-16 sm:mt-20 scroll-mt-24"
+      className="scroll-mt-24"
     >
-      <span className="inline-block rounded-lg bg-orange-100 px-3 py-1 text-sm sm:text-base font-semibold text-orange-800 dark:bg-slate-800 dark:text-orange-400 shadow-2xs">
-        Achievements
-      </span>
+      <h2 className="heading">Achievements</h2>
 
       <div className="relative mt-6 sm:mt-8">
         {/* Timeline line */}
@@ -117,32 +115,12 @@ export default function Hackathons() {
 
               {/* Card */}
               <div
-                className="
-                  flex-1
-                  overflow-hidden
-                  rounded-2xl
-                  sm:rounded-3xl
-                  border
-                  border-zinc-200/80
-                  bg-white/70
-                  backdrop-blur-xl
-                  shadow-sm
-                  transition-all
-                  duration-300
-                  hover:-translate-y-1.5
-                  hover:shadow-xl
-                  hover:border-orange-300/80
-
-                  dark:border-slate-800/80
-                  dark:bg-slate-900/60
-                  dark:hover:border-sky-500/40
-                  dark:hover:shadow-sky-500/10
-                "
+                className="event"
               >
                 <div
                   className={
                     hackathon.images?.length
-                      ? "grid grid-cols-1 lg:grid-cols-[1fr_380px]"
+                      ? "grid grid-cols-1 lg:grid-cols-[1.35fr_1fr]"
                       : "grid grid-cols-1"
                   }
                 >
@@ -243,7 +221,7 @@ export default function Hackathons() {
 
                   {/* ================= RIGHT ================= */}
                   {hackathon.images && (
-                    <div className="flex h-full items-center justify-center border-t lg:border-t-0 lg:border-l border-zinc-200/70 p-4 sm:p-6 dark:border-slate-800/80">
+                    <div className="album">
                       <div className="w-full max-w-md">
                         <ImageCarousel images={hackathon.images} />
                       </div>

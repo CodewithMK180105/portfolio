@@ -1,89 +1,27 @@
 @import "tailwindcss";
-
-/* Enable dark: variants based on the .dark class */
 @custom-variant dark (&:where(.dark, .dark *));
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-.dark {
-  --background: #0b1120;
-  --foreground: #f1f5f9;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-@keyframes flarePulse {
-  0%, 100% {
-    transform: scale(0.85);
-    opacity: 0.35;
-  }
-  50% {
-    transform: scale(1.15);
-    opacity: 0.95;
-  }
-}
-
-@keyframes floatSlow {
-  0%, 100% {
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-  50% {
-    transform: translate3d(25px, -35px, 0) scale(1.08);
-  }
-}
-
-@keyframes floatReverse {
-  0%, 100% {
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-  50% {
-    transform: translate3d(-30px, 30px, 0) scale(0.95);
-  }
-}
-
-@keyframes gradientShift {
-  0% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-  100% {
-    background-position: 0% 50%;
-  }
-}
-
-.animate-flare-pulse {
-  animation: flarePulse 4s ease-in-out infinite;
-}
-
-.animate-float-slow {
-  animation: floatSlow 18s ease-in-out infinite;
-}
-
-.animate-float-reverse {
-  animation: floatReverse 22s ease-in-out infinite;
-}
-
-.animate-gradient-text {
-  background-size: 200% auto;
-  animation: gradientShift 6s ease-in-out infinite;
+  --font-sans: var(--font-geist-sans), Arial, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+  --color-zinc-900: var(--ink);
+  --color-zinc-800: var(--ink);
+  --color-zinc-600: var(--copy);
+  --color-zinc-500: #486178;
+  --color-zinc-200: #bbcce0;
+  --color-slate-100: var(--ink);
+  --color-slate-200: var(--ink);
+  --color-slate-300: var(--copy);
+  --color-slate-400: #c1d1db;
+  --color-slate-500: #adc1cf;
+  --color-slate-800: #28506a;
+  --color-slate-900: #103951;
+  --color-orange-100: var(--accent);
+  --color-orange-300: var(--accent);
+  --color-orange-400: var(--accent);
+  --color-orange-500: var(--highlight);
+  --color-orange-600: var(--highlight);
+  --color-sky-400: var(--highlight);
+  --color-sky-500: var(--highlight);
+  --color-blue-600: var(--highlight);
 }
