@@ -8,7 +8,7 @@ import ImageCarousel from "@/components/ImageCarousel";
 
 export default function Projects() {
   const projects = [
-        {
+    {
       title: "Seekr",
       duration: "December 2026",
       image: [
@@ -37,6 +37,57 @@ export default function Projects() {
       },
     },
     {
+      title: "MailPilot",
+      duration: "December 2026",
+      image: [
+        "/images/mailpilot-1.png",
+        "/images/mailpilot-2.png",
+        "/images/mailpilot-3.png",
+      ],
+      description:
+        "MailPilot is a full-stack bulk email automation platform that enables users to create personalized email campaigns, import recipients from CSV and Excel files, manage dynamic templates, schedule email delivery, and monitor real-time campaign progress and delivery reports.",
+      techStack: [
+        "Next.js",
+        "TypeScript",
+        "NestJS",
+        "PostgreSQL",
+        "Prisma ORM",
+        "Redis & BullMQ",
+        "SendGrid API",
+        "Tailwind CSS",
+      ],
+      links: {
+        github: "https://github.com/CodewithMK180105/mailpilot",
+        demo: "https://mailpilot.mkgupta.in/",
+        presentation: "",
+      },
+    },
+    {
+      title: "KeepMyNotes",
+      duration: "December 2026",
+      image: [
+        "/images/keepmynotes-1.png",
+        "/images/keepmynotes-2.png",
+        "/images/keepmynotes-3.png",
+      ],
+      description:
+        "KeepMyNotes is a real-time collaborative whiteboard that combines freehand drawing, flowcharts, rich text, Markdown, Mermaid diagrams, and code editing. It supports Google authentication, role-based sharing, comments, version history, and cloud-based storage.",
+      techStack: [
+        "Next.js & React",
+        "Node.js",
+        "TypeScript & JavaScript",
+        "PostgreSQL (Neon)",
+        "Socket.IO",
+        "Cloudinary",
+        "Google OAuth 2.0 & JWT",
+      ],
+      links: {
+        github: "https://github.com/CodewithMK180105/keepmynotes",
+        demo: "https://keepmynotes.mkgupta.in/",
+        presentation: "",
+      },
+    },
+    {
       title: "EduTrace AI",
       duration: "March 2026",
       image: [
@@ -60,33 +111,6 @@ export default function Projects() {
       links: {
         github: "https://github.com/CodewithMK180105/EduTrace-Ai",
         demo: "https://youtu.be/W2O-F-VXsIA?si=UsG8lUt15M3vpcGH",
-        presentation: "",
-      },
-    },
-    {
-      title: "Attendease",
-      duration: "February 2026",
-      image: [
-        "/images/hod-panel.png",
-        "/images/teacher-panel.png",
-        "/images/student-dashboard.png",
-        "/images/reports.png",
-      ],
-      description:
-        "A role-based attendance request management portal that digitizes attendance concession workflows through request submission, approval tracking, document uploads, and automated Excel report generation.",
-      techStack: [
-        "Next.js",
-        "TypeScript",
-        "MongoDB",
-        "Cloudinary",
-        "Shadcn UI",
-        "Tailwind CSS",
-        "Framer Motion",
-        "Nodemailer",
-      ],
-      links: {
-        github: "https://github.com/CodewithMK180105/Attendance_Request_System",
-        demo: "attendease-eight.vercel.app/",
         presentation: "",
       },
     },
