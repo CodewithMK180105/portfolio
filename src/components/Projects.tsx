@@ -114,33 +114,6 @@ export default function Projects() {
         presentation: "",
       },
     },
-    {
-      title: "DevSprint",
-      duration: "July 2026",
-      image: [
-        "/images/devsprint-dashboard.png",
-        "/images/devsprint-graphs.png",
-        "/images/devsprint-calendars.png",
-        "/images/devsprint-settings.png",
-      ],
-      description:
-        "A collaborative project management platform with workspaces, task tracking, role-based collaboration, event-driven automations, email notifications, and real-time workflow management.",
-      techStack: [
-        "React.js",
-        "Redux Toolkit",
-        "Node.js",
-        "Express.js",
-        "PostgreSQL",
-        "Prisma",
-        "Clerk",
-        "Inngest",
-      ],
-      links: {
-        github: "https://github.com/CodewithMK180105/DevSprint",
-        demo: "dev-sprints.netlify.app/",
-        presentation: "",
-      },
-    },
   ];
 
   return (

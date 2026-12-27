@@ -1,5 +1,8 @@
 import Image from "next/image";
+import { Kalam } from "next/font/google";
 import { ArrowUpRight, Mail } from "lucide-react";
+
+const handwriting = Kalam({ subsets: ["latin"], weight: "400" });
 
 export default function Hero() {
   return (
@@ -16,7 +19,7 @@ export default function Hero() {
               </svg>
             </span>
           </h1>
-          <p>Framework Engineer Intern @ Quantiphi | Software Engineer | Generative AI &amp; AI Agents | Full-Stack Development | Google Cloud ACE &amp; Claude CCDV-F Certified</p>
+          <p>Framework Engineer @Quantiphi (Intern) | Backend & Full-Stack Development | Generative AI, AI Agents & RAG | 2x Google Cloud Certified – Professional Cloud Developer & ACE</p>
           <a className="cta" href="#contact">
             <Mail size={18} /> Get In Touch <ArrowUpRight size={19} />
           </a>
@@ -36,7 +39,12 @@ export default function Hero() {
       </div>
       <div id="about">
         <h2>About</h2>
-        <p>I&apos;m a Software Engineer and Framework Engineer Intern at Quantiphi, focused on building scalable applications, backend systems, and AI-powered solutions. At Quantiphi, I&apos;ve contributed to enterprise projects involving Node.js backend integrations, conversational AI migration, Vertex AI, BigQuery analytics, and scalable notification services. My technical expertise includes React.js, Next.js, Node.js, Express.js, TypeScript, Python, PostgreSQL, and MongoDB, along with hands-on experience in Generative AI, Google ADK, RAG pipelines, and Google Cloud Platform. I&apos;m a Google Cloud Certified Associate Cloud Engineer and Claude CCDV-F certified developer.</p>
+        <article className={`notebook ${handwriting.className}`}>
+          <p>I&apos;m a Software Engineer focused on backend engineering, full-stack development, and AI-powered applications.</p>
+          <p>As a Framework Engineer Intern at Quantiphi, I contribute to enterprise projects involving backend integrations, conversational AI migrations, Google Cloud services, BigQuery analytics, and automated notification systems. My previous experience includes developing EdTech platforms, interview management systems, CRM applications, and corporate websites.</p>
+          <p>I work with TypeScript, Python, React.js, Next.js, Node.js, NestJS, PostgreSQL, MongoDB, and Redis, with hands-on experience in API design, caching, asynchronous processing, Generative AI, AI Agents, and RAG. I apply object-oriented programming, design patterns, and low-level design principles to build efficient and maintainable software.</p>
+          <p><span>Certifications:</span> Google Cloud Professional Cloud Developer (PCD), Associate Cloud Engineer (ACE), Google Enterprise Agent Development (GEAD), and Claude Certified Developer – Foundations (CCDV-F).</p>
+        </article>
       </div>
     </section>
   );

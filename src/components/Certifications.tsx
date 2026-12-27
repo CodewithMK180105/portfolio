@@ -17,6 +17,16 @@ export interface Certification {
 
 const certifications: Certification[] = [
   {
+    title: "Google Cloud Professional Cloud Developer (PCD)",
+    issuer: "Google Cloud",
+    credentialUrl:
+      "https://www.credly.com/badges/a2f33345-d548-4b84-b1ea-109e6b6979af/public_url",
+    badgeId: "PCD",
+    icon: SiGooglecloud,
+    accentColor: "#4285F4",
+    category: "Cloud Development",
+  },
+  {
     title: "Google Cloud Associate Cloud Engineer (ACE)",
     issuer: "Google Cloud",
     credentialUrl:
